@@ -89,7 +89,7 @@ while True:
                     cv2.FONT_HERSHEY_SIMPLEX, 1.2, (0, 165, 255), 3)
     else:
         if detect_camera_moved(prev_gray, gray):
-            cv2.git initputText(frame, "CAMERA MOVED!", (50, 150),
+            cv2.git putText(frame, "CAMERA MOVED!", (50, 150),
                         cv2.FONT_HERSHEY_SIMPLEX, 1.2, (255, 0, 0), 3)
 
     # Update previous frame
